@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title> my portfolio</title>
+	<style>
+		.navbar
+		{
+		
+		background-color: red;
+		display: flex;
+		justify-content: space-between;
+		padding: 10px;
+
+		}
+	
+	
+
+
+
+		form {
+			display: flex;
+			flex-direction: column;
+			margin:20px;
+			padding:20px;
+			background-color: #ccc;
+			border-radius: 20px;
+			flex-direction: column;
+			max-width: 400px;
+			gap: 10px;
+		}
+		
+		input[type="text"],input[type="email"],input[type="date"],input[type="color"],input[type="range"],input[type="list"],button, textarea, select{
+			margin-left:20px;
+			margin-bottom:20px;
+			width:60%;
+			padding:14px;
+			border:1px solid black;
+			
+
+		}
+		input:hover {
+			border-radius: 30px;
+			background-color: yellow;
+
+		}
+		h3 {
+			margin-right: 30px;
+		}
+		form:hover {
+			background-color: skyblue;
+			border-radius: 30px;
+		}
+		button:hover {
+			background-color: blue;
+			border-radius: 30px;
+		}
+		.MY-CARD {
+			display: flex;
+			flex-direction: ROW;
+			gap: 20PX;
+			justify-content: center;
+		}
+		.MY-CARD .CARD {
+			background-color: #222;
+			color: white;
+			padding: 20PX;
+			border-radius: 10PX;
+
+		}
+
+		
+		
+	</style>
+</head>
+<body>
+	<div class="navbar">
+	<nav class="nav">
+		<h1>My portfolio</h1>
+<a href="#hobby"
+> hobby
+</a>
+<a href="#contect" target="blank">contect me</a>
+</nav>
+</div>
+<section>
+	<div class="MY-CARD">
+		<div class="CARD">
+<h1>my name is lucky
+ </h1>
+ <h1>i'm student od biyani college</h1>
+</div>
+</div>
+ <div class="hobby">
+ 	
+ <section id="hobby">
+ 	<h1>
+ 		my hobby
+ 	</h1>
+ 	<h3>
+ 		my hobby is gaming
+ 	</h3>
+ 	<p>
+ 		gaming is my hobby 
+ 	</p>
+ </section>
+ <section>
+ 	<details>
+ 		<summary> I have a secret</summary>
+ 		<p>
+ 			I love to gaming
+ 		</p>
+ 	</details>
+ 	<section>
+ 		<label>my html progress</label>
+ 		<progress value="60" max="100">
+ 	</section>
+ 	<section>
+ 		<label>
+ 			my progress
+ 		</label>
+ 		<meter value="7" min="3" max="10" low="4" high="7"></meter>
+ 	</section>
+ </section>
+ <section>
+ 	<table border="10px"solid black cellpadding="20">
+ 		<thead>
+ 			<tr>
+ 				<th>S.no</th>
+ 				<th>name</th>
+ 				<th>class</th>
+ 				<th>hobby</th>
+ 				<th>progress</th>
+ 				<th>progress</th>
+ 			</tr>
+ 		</thead>
+ 		<tbody>
+ 			<tr>
+ 				<td>1</td>
+ 				<td>lucky</td>
+ 				<td>2</td>
+ 				<td>pubg</td>
+ 				<td><progress value="60" max="100"></td>
+ 					<td><meter value="7" min="3" max="10" low="4" high="7"></meter></td>
+ 			</tr>
+ 			<tr>
+ 				<td>2</td>
+ 				<td>mohit</td>
+ 				<td>3</td>
+ 				<td>free fire</td>
+ 				<td><progress value="40" max="100"></td>
+ 					<td><meter value="7" min="3" max="10" low="4" high="7"></meter></td>
+ 			</tr>
+
+ 		</tbody>
+ 	</table>
+ </section>
+ <section>
+ 	
+  <video src="https://www.pexels.com/video/aerial-view-of-brisbane-city-skyline-37158380/" width="200px" controls></video>
+ </section>
+ <section>
+ 	
+ </section>
+ <div id="contect">
+
+ <form>
+ 	<center><h3>contect us</h3></center>
+ 	<p><input type="text" placeholder="enter name" name="name"></p>
+ 	<p><input type="email" placeholder="email" name="name"></p>
+ 	<p><textarea rows="4" placeholder="your message"></textarea></p>
+ 	<p><input type="color" name="color"></p>
+ 	<p>date<input type="date" name="date"></p>
+ 	<input type="range" value="70"
+ 	max="100"><br>
+ 	<select>
+ 		<option>1st year</option>
+ 		<option>2st year</option>
+ 		<option>3st year</option>
+ 	</select>
+ 	<input type="list" list="browers" id="mylist" placeholder="enter year">
+ 	<datalist id="browers">
+ 		<option>1st year</option>
+ 		<option>2st year</option>
+ 		<option>3st year</option>
+
+ 		
+ 	</datalist>
+ 	<p><button>done</button></p>
+ </form>
+</div>
+</body>
+</html>
