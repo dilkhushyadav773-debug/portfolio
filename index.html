@@ -1,155 +1,323 @@
-<!DOCTYPE html>
-<html>
+<!doctype>
+<html lang="en">
 <head>
-	<title> my portfolio</title>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>My Portfolio </title>
+	<link rel="stylesheet" href="style.CSS">
+
 	<style>
-		.navbar
-		{
+		main{
+			max-width:1020px;
+			margin:0 auto;
+			}
 		
-		background-color: red;
-		display: flex;
-		justify-content: space-between;
-		padding: 10px;
+		nav{
+			border:2px;
+			background-color:black;
+			font-size:20px;
+			}
+		a:hover{
+			color:red;
+		font-size: 30px;}
+		nav,a{
+			color:brown;
+			text-decoration:none;
 
-		}
-	
-	
-
-
-
-		form {
-			display: flex;
-			flex-direction: column;
-			margin:20px;
-			padding:20px;
-			background-color: #ccc;
-			border-radius: 20px;
-			flex-direction: column;
-			max-width: 400px;
-			gap: 10px;
-		}
-		
-		input[type="text"],input[type="email"],input[type="date"],input[type="color"],input[type="range"],input[type="list"],button, textarea, select{
-			margin-left:20px;
-			margin-bottom:20px;
-			width:60%;
-			padding:14px;
-			border:1px solid black;
+			}
+		section{
+			padding:42px;
+			margin:30px;
+			}
+		@media screen and (max-width:768px) {
+			.my-cards{ flex-direction:column;}
+			#navbar{ flex-direction:column;}
+			.form-outer{ flex-direction:column;}
+			}
 			
+		#navbar{
+	border:2px;
+	background-color:black;
+	padding:20px 40px;
+	font-size:20px;
+	display:flex;
+	justify-content: space-between;
+	align-items:center;
+	position:sticky;
+	top:0;
+	overflow:hidden;
+	z-index:1000;
+	margin:0px;
+	border-radius: 30px;
+}
 
-		}
-		input:hover {
-			border-radius: 30px;
-			background-color: yellow;
+.innernav{
+	display:flex;
+	gap:10px;
+	text-decoration:none;
+}
+	
+a:hover{
+	color:red;}
 
-		}
-		h3 {
-			margin-right: 30px;
-		}
-		form:hover {
-			background-color: skyblue;
-			border-radius: 30px;
-		}
-		button:hover {
-			background-color: blue;
-			border-radius: 30px;
-		}
-		.MY-CARD {
-			display: flex;
-			flex-direction: ROW;
-			gap: 20PX;
-			justify-content: center;
-		}
-		.MY-CARD .CARD {
-			background-color: #222;
-			color: white;
-			padding: 20PX;
-			border-radius: 10PX;
-
-		}
-
+nav>a{
+	cursor:default;
+}
 		
+section{
+	padding:42px;
+	margin:30px;}
+
+table,tr,td,th{
+	border: 2px solid black;
+	}
+
+#myform{
+	display:flex;
+	flex-direction: column;
+	margin:20px;
+	padding:20px;
+	border:1px solid brown;
+	border-radius:12px;
+}
+
+form{
+	
+	padding:12px;
+	margin:12px;
+}
+
+#myform p{
+	padding:10px;
+	margin:10px;
+}
+input[type="text"], input[type="email"], input[type="date"], select,textarea, .datalist{
+	margin-right:20px;
+	margin-bottom:20px;
+	padding:20px;
+	width:100%;
+	border:none;
+	box-shadow:7px 9px 16px grey;
+}
+
+button{
+	width:100%;
+	border:none;
+	border-radius:4px;
+	background-color:green;
+	justify-content: center;
+	color:white;
+	font-size:16px;
+	cursor:pointer;
+	padding:12px;
+}
+
+button:hover{
+	background-color:rgb(75, 184, 70);
+}
+
+.media{
+	position:relative;
+}
+
+.random{
+	background-color:grey;
+	color:white;
+	font-family:times new roman;
+	text-decoration:underline;
+	text-align:center;
+	border-radius:18px;
+}
+
+.my-cards{
+	display:flex;
+	flex-direction:row;
+	gap:60px;
+	justify-content:center;	
+}
+
+.card{
+	background-color:#ccc;
+	border:none;
+	border-radius:14px;
+	padding:12px;
+	margin:10px;
+	color:white;
+}
+
+.form-outer{
+	display:flex;
+}
 		
 	</style>
-</head>
-<body>
-	<div class="navbar">
-	<nav class="nav">
-		<h1>My portfolio</h1>
-<a href="#hobby"
-> hobby
-</a>
-<a href="#contect" target="blank">contect me</a>
-</nav>
-</div>
-<section>
-	<div class="MY-CARD">
-		<div class="CARD">
-<h1>my name is lucky
- </h1>
- <h1>i'm student od biyani college</h1>
-</div>
-</div>
- <div class="hobby">
- 	
- <section id="hobby">
- 	<h1>
- 		my hobby
- 	</h1>
- 	<h3>
- 		my hobby is gaming
- 	</h3>
- 	<p>
- 		gaming is my hobby 
- 	</p>
- </section>
- <section>
- 	<details>
- 		<summary> I have a secret</summary>
- 		<p>
- 			I love to gaming
- 		</p>
- 	</details>
- 	<section>
- 		<label>my html progress</label>
- 		<progress value="60" max="100">
- 	</section>
- 	<section>
- 		<label>
- 			my progress
- 		</label>
- 		<meter value="7" min="3" max="10" low="4" high="7"></meter>
- 	</section>
- </section>
- <section>
- 	
- </section>
- <div id="contect">
+	</head>
 
- <form>
- 	<center><h3>contect us</h3></center>
- 	<p><input type="text" placeholder="enter name" name="name"></p>
- 	<p><input type="email" placeholder="email" name="name"></p>
- 	<p><textarea rows="4" placeholder="your message"></textarea></p>
- 	<p><input type="color" name="color"></p>
- 	<p>date<input type="date" name="date"></p>
- 	<input type="range" value="70"
- 	max="100"><br>
- 	<select>
- 		<option>1st year</option>
- 		<option>2st year</option>
- 		<option>3st year</option>
- 	</select>
- 	<input type="list" list="browers" id="mylist" placeholder="enter year">
- 	<datalist id="browers">
- 		<option>1st year</option>
- 		<option>2st year</option>
- 		<option>3st year</option>
+<body style="background-color:lavender;">
+<main>
 
- 		
- 	</datalist>
- 	<p><button>done</button></p>
- </form>
-</div>
+	<nav id="navbar">
+		<a href="https://www.youtube.com/playlist?list=PLu0W_9lII9agq5TrH9XLIKQvv0iaF2X3w" target="_blank"><img src="https://encrypted-		
+tbn0.gstatic.com/images?q=tbn:ANd9GcRivr2672OzgSq9hBDbPQLqFNwL3jtEbsF14Q&s" height="80px" id="logo"></a>
+			<div class="innernav">
+				<a href="">Home</a>
+				<a href="">College</a>
+				<a href="#video">About Us</a>
+				<a href="#myform">Contact Us</a>
+			</div>
+	</nav>
+
+	<section style="background-color:rgb(235, 116, 116);"
+	border-radius="20px">
+	<h1 align="center"><u>PORTFOLIO</u></h1>
+	<h2>My name is lucky.</h2>
+	<h3>I'm from 2nd semester and from BCA stream.</h3>
+
+	<p>I'm from jaipur and my college name is Biyani College, Jaipur.</p>
+	</section>
+
+	<section style="background-color:brown;">
+		<details>
+			<summary>I have a secret</summary>
+			<p>I can solve a rubik's cube in a minute.</p>
+		</details>
+	</section>
+
+	<section class="random">
+		<h1>Random</h1>
+		<div class="my-cards">
+			<div class="card">
+				<h1>My name is Adolf hitler.</h1>
+				<h3>I'm from germany member of nazi.</h3>
+			</div>
+			<div class="card">
+				<h1>I like to play with jew</h1>
+				<h3>Painting is a forbbiden talent of mine</h3>
+			</div>
+		</div>
+	</section>
+
+	<section class="random">
+		<div class="my-cards">
+			<div class="card" style="background-color:black; color:white;">
+				<label>My HTML progress</label>
+				<progress value="69" max="100">
+			</div>
+			<div class="card" style="background-color:black; color:white;">
+				<label>My Workshop progress</label>
+				<meter value="4" min="1" max="10" low="6" high="10">
+			</div>
+		</div>
+	</section>
+
+	<div id="myform">
+		<h2><center><u>Contact Us</u></center></h2>
+		<div class="form-outer">
+			<div class="mydetails">
+				<h3>My E-mail: </h3>
+				<p>hellomanjeet@gmail.com</p>
+				<h3>My Phone: </h3>
+				<p>+91 98987 10911</p>
+			</div>
+			<form>
+				<p>Name:  <input  type="text" name="text" placeholder="Your name" required></p>
+				<p>E-mail:  <input type="email" name="email" placeholder="Enter your email" required></p>
+				<p>Date of birth  <input type="date" name="date"></p>
+		
+				<p>Address: <textarea rows="4" placeholder="Your message"></textarea></p>
+				<p>Select your year
+					<select>
+						<option value="">--select your year--</option>
+						<option value="1st_year">1st year</option>
+						<option value="2nd_year">2nd year</option>
+						<option value="3rd_year">3rd year</option>
+ 					</select>
+				</p>
+				<p>
+				<input class=datalist list="browsers" id="mylist" placeholder="select or type">
+					<datalist id="browsers">
+						<option>1st semester</option>
+						<option>2nd semester</option>
+						<option>3rd semester</option>
+						<option>4th semester</option>
+						<option>5th semester</option>
+						<option>6th semester</option>
+					</datalist>
+				</p>
+
+				<p><button type="submit">Submit</button></p>
+			</form>	
+		</div>
+	</div>
+
+	
+	<section style="background-color:rgb(235, 116, 116);">
+		<p><input type="color" name="color"></p>
+		<p><input type="date" name="date"></p>
+		<p><input type="range" value="70" max="100"></p>
+	</section>
+
+	<section style="background-color:rgb(41,237,71)">
+		<table>
+			<thead>
+				<tr>
+					<th>Sr. No.</th>
+					<th>Student Name</th>
+					<th>Student class</th>
+					<th>Student Hobby</th>
+					<th>Student Progress</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td>1</td>
+					<td>Mohit</td>
+					<td>BCA 2nd sem</td>
+					<td>Running</td>
+					<td><progress value="50" max="100"></td>
+				</tr>
+				<tr>
+					<td>2</td>
+					<td>Manjeet</td>
+					<td>BCA 2nd sem</td>
+					<td>Drawing</td>
+					<td><progress value="70" max="100"></td>
+				</tr>
+				<tr>
+					<td>3</td>
+					<td>Nirmal</td>
+					<td>BCA 2nd sem</td>
+					<td>Gaming</td>
+					<td><progress value="30" max="100"></td>
+				</tr>
+			</tbody>
+		</table>
+	</section>
+		
+	<section style="background-color:rgb(41, 237, 71);" id="abouthobby">
+	<h1 align="center"><u>MY HOBBY</u></h1>
+	<h3>Drawing</h3>
+	<p>My hobby is drawing and i love to draw anime charachter, reference and 3D models. I like to draw since, I was a child.</p>
+	</section>
+	
+	
+</main>	
+
+
+<script>
+	let myForm = document.getElementById("myform");
+	myForm.addEventListener("submit",function(event) {
+		event.preventDefault();
+		let myName = document.getElementById("name");	
+		let nameValue = myName.value;
+		if (nameValue === "") {
+			alert("enter your first name");
+		}	
+		else{
+			alert("success");
+		}
+	});
+	
+
+</script>
 </body>
 </html>
